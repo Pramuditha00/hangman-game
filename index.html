@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hangman (Browser GUI)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix-bg"></canvas>
+  <div class="app">
+    <div class="card">
+      <h1>Hangman</h1>
+      <p class="sub">Guess the word before the stickman is complete.</p>
+
+      <div class="controls">
+        <label class="chip">Category: <strong id="catLabel">Tech</strong></label>
+        <select id="category">
+          <option value="tech" selected>Tech</option>
+          <option value="animals">Animals</option>
+          <option value="food">Food</option>
+        </select>
+        <button class="primary" id="newGame">New Game</button>
+      </div>
+
+      <div class="row" style="margin-top:12px;">
+        <span class="chip">Wrong: <strong id="wrongCount">0</strong>/<strong id="maxWrong">6</strong></span>
+        <span class="chip">Used: <strong id="usedCount">0</strong></span>
+      </div>
+
+      <div class="word" id="word"></div>
+
+      <div class="status" id="status"></div>
+
+      <div class="keyboard" id="keyboard"></div>
+
+      <div class="small">Tip: You can also type on your keyboard (A–Z).</div>
+    </div>
+
+    <div class="card">
+      <h1>Hangman Board</h1>
+      <p class="sub">Every wrong guess adds a part.</p>
+      <div class="hangman" id="board"></div>
+      <div class="status" id="final"></div>
+    </div>
+  </div>
+<script src="script.js"></script>
+
+</body>
+</html>
